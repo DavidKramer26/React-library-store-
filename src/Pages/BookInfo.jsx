@@ -1,7 +1,7 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import React from "react";
 import { Link, useParams } from "react-router-dom";
-import Book from "  ../components/Book";
+import Book from "../components/Book";
 import Price from "../components/Price";
 import Rating from "../components/Rating";
 

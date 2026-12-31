@@ -1,6 +1,6 @@
 
 import React, { useState } from "react";
-import Book from "../components/book";
+import Book from "../components/Book";
 
 const Books = ({ books: initialBooks = [] }) => {
   const [books, setBooks] = useState(initialBooks);

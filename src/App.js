@@ -5,7 +5,7 @@ import Nav from "./components/Nav";
 import Footer from "./components/Footer";
 import Home from "./Pages/Home";
 import Books from "./Pages/Books";
-import BookInfo from "./Pages/Bookinfo";
+import BookInfo from "./Pages/BookInfo";
 import Cart from "./Pages/Cart";
 import { books } from "./data";
 
